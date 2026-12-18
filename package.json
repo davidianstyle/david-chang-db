@@ -20,7 +20,7 @@
   "dependencies": {
     "chai": "^4.2.0",
     "chalk": "^2.4.2",
-    "figlet": "^1.2.3",
+    "figlet": "^1.11.3",
     "inquirer": "^6.4.1",
     "inquirer-recursive": "0.0.6",
     "lodash": "^4.18.1",
